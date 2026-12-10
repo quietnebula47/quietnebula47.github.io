@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>磨菇tv传媒_原创影视内容平台_磨菇tv传媒短视频与直播</title>
+<meta name="description" content="磨菇tv传媒是专注原创短视频与网络直播的内容品牌，提供磨菇tv传媒自制剧、创作者孵化、品牌直播与城市文化纪录内容，坚持真实表达与品质创作。">
+<meta name="keywords" content="磨菇tv传媒,原创短视频,网络直播,内容创作,创作者孵化">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.mogutv-media.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="磨菇tv传媒_原创影视内容平台_磨菇tv传媒短视频与直播">
+<meta property="og:description" content="磨菇tv传媒专注于原创短视频、网络直播与城市文化纪录内容的制作与传播。">
+<meta property="og:site_name" content="磨菇tv传媒">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ccircle cx='32' cy='34' r='15' fill='%23f2b95c'/%3E%3Crect x='27' y='28' width='10' height='12' rx='3' fill='%231f6f5c'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "磨菇tv传媒",
+  "alternateName": "磨菇tv",
+  "url": "https://www.mogutv-media.com/",
+  "description": "磨菇tv传媒是专注原创短视频与网络直播的内容品牌，涵盖自制剧、创作者孵化、品牌直播与城市文化纪录。",
+  "slogan": "真实表达，品质创作",
+  "foundingDate": "2018",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://www.mogutv-media.com/about",
+    "https://www.mogutv-media.com/creator"
+  ]
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6f5c;
+    --brand-dark:#14493d;
+    --brand-light:#e4f1ec;
+    --accent:#f2b95c;
+    --accent-dark:#d99a2c;
+    --ink:#1c2b2a;
+    --ink-soft:#48605c;
+    --line:#cfded8;
+    --bg:#f6faf8;
+    --white:#ffffff;
+    --shadow:0 10px 30px rgba(20,73,61,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+  .wrap{width:92%;max-width:1180px;margin:0 auto}
+  .btn{
+    display:inline-block;padding:.7em 1.6em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;border:2px solid var(--brand);
+    cursor:pointer;transition:background .25s,transform .25s,box-shadow .25s;
+    font-size:.95rem;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand-dark);border-color:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow);outline:none}
+  .btn-ghost{background:transparent;color:var(--brand)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);color:var(--brand-dark);border-color:var(--brand)}
+  .btn-accent{background:var(--accent);border-color:var(--accent);color:#402c06}
+  .btn-accent:hover,.btn-accent:focus-visible{background:var(--accent-dark);border-color:var(--accent-dark);color:#2b1d00}
+
+  /* 顶部导航 */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,250,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+  .logo{font-size:1.35rem;font-weight:800;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;flex-shrink:0}
+  .logo .dot{width:.85em;height:.85em;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(242,185,92,.28)}
+  .nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+  .nav-links a{
+    padding:.45em .8em;border-radius:10px;font-size:.92rem;color:var(--ink-soft);
+    transition:background .2s,color .2s;font-weight:500;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+  .nav-actions{display:flex;align-items:center;gap:.5rem}
+  .nav-toggle{display:none;background:var(--brand-light);border:none;color:var(--brand-dark);
+    font-size:1.35rem;width:44px;height:44px;border-radius:12px;cursor:pointer;line-height:1}
+  .nav-toggle:focus-visible{outline:3px solid var(--accent)}
+  .search-mini{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .3rem .15rem .9rem}
+  .search-mini input{border:none;background:transparent;outline:none;width:9.5rem;font-size:.88rem;color:var(--ink);padding:.35em 0}
+  .search-mini button{background:var(--brand);border:none;color:#fff;border-radius:999px;padding:.42em .85em;font-size:.82rem;cursor:pointer;transition:background .2s}
+  .search-mini button:hover{background:var(--brand-dark)}
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(circle at 88% 12%,rgba(242,185,92,.35),transparent 46%),
+      radial-gradient(circle at 8% 82%,rgba(31,111,92,.22),transparent 50%),
+      linear-gradient(160deg,#eaf5f0 0%,#f6faf8 58%,#eef6f2 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);color:var(--brand-dark);margin-bottom:1rem}
+  .hero h1 em{font-style:normal;color:var(--brand);position:relative}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;background:rgba(242,185,92,.55);z-index:-1;border-radius:4px}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:34rem;margin-bottom:1.6rem}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+  .tag{background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-size:.82rem;padding:.3em .95em;border-radius:999px;transition:border-color .2s,color .2s}
+  .tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:22px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+  .float-card{
+    position:absolute;left:-1rem;bottom:-1.2rem;background:#fff;border-radius:var(--radius);
+    padding:.85rem 1.1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;max-width:15rem;
+    border:1px solid var(--line);
+  }
+  .float-card strong{display:block;font-size:1rem;color:var(--brand-dark)}
+  .float-card span{font-size:.78rem;color:var(--ink-soft)}
+  .float-card .pulse{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);flex-shrink:0;box-shadow:0 0 0 0 rgba(242,185,92,.7);animation:pulse 2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(242,185,92,0)}100%{box-shadow:0 0 0 0 rgba(242,185,92,0)}}
+
+  /* 通用 section */
+  section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+  .sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;color:var(--brand);
+    background:var(--brand-light);padding:.28em 1em;border-radius:999px;margin-bottom:.8rem;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,3vw,2.05rem);color:var(--brand-dark);margin-bottom:.7rem}
+  .sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+  /* 数据条 */
+  .stats{background:var(--brand-dark);color:#e9f4f0;padding:2.2rem 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+  .stat b{font-size:clamp(1.4rem,3vw,2rem);color:var(--accent);display:block;line-height:1.2}
+  .stat span{font-size:.86rem;opacity:.88}
+
+  /* 内容矩阵 */
+  .grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b8d3ca}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{font-size:1.06rem;color:var(--brand-dark)}
+  .card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#7b918c;border-top:1px dashed var(--line);padding-top:.7rem}
+  .like-btn{
+    background:var(--brand-light);border:1px solid transparent;color:var(--brand);
+    border-radius:999px;padding:.25em .8em;font-size:.8rem;cursor:pointer;transition:background .2s,color .2s,transform .2s;
+  }
+  .like-btn:hover{background:#d3e9e1;transform:scale(1.04)}
+  .like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .like-btn.liked{background:var(--accent);color:#3a2700;font-weight:700}
+
+  /* 筛选区 */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1.1em;
+    font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .filter-result{font-size:.86rem;color:#7b918c;margin-bottom:1rem;min-height:1.4em}
+  .empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+  .empty-tip.show{display:block}
+
+  /* 关于 */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+  .about-img{position:relative}
+  .about-img img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+  .about-img .badge{
+    position:absolute;right:-.8rem;top:1rem;background:var(--accent);color:#3a2700;font-weight:800;
+    padding:.7rem 1rem;border-radius:14px;box-shadow:var(--shadow);text-align:center;line-height:1.2;font-size:.85rem;
+  }
+  .about-txt h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand-dark);margin-bottom:1rem}
+  .about-txt p{color:var(--ink-soft);margin-bottom:1rem;font-size:.97rem}
+  .value-list{display:grid;gap:.7rem;margin-top:1.2rem}
+  .value-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.93rem;color:var(--ink)}
+  .value-list li::before{content:"◆";color:var(--accent-dark);font-size:.8rem;line-height:1.8;flex-shrink:0}
+
+  /* 时间轴 */
+  .timeline{position:relative;max-width:52rem;margin:0 auto;padding-left:1.6rem}
+  .timeline::before{content:"";position:absolute;left:.38rem;top:.5rem;bottom:.5rem;width:3px;background:linear-gradient(var(--brand),var(--accent));border-radius:3px}
+  .tl-item{position:relative;padding:0 0 1.7rem 1.4rem}
+  .tl-item::before{content:"";position:absolute;left:-1.3rem;top:.4rem;width:.85rem;height:.85rem;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+  .tl-item time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:1px}
+  .tl-item h3{font-size:1.02rem;margin:.25rem 0 .3rem;color:var(--brand-dark)}
+  .tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+  /* 评论 + FAQ */
+  .two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:start}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,1.8rem)}
+  .panel h2{font-size:clamp(1.2rem,2.6vw,1.7rem);color:var(--brand-dark);margin-bottom:1.1rem}
+  .comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+  .comment:last-of-type{border-bottom:none}
+  .avatar{width:42px;height:42px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.95rem}
+  .comment strong{font-size:.92rem;color:var(--brand-dark)}
+  .comment time{font-size:.75rem;color:#8aa19c;margin-left:.5rem}
+  .comment p{font-size:.9rem;color:var(--ink-soft);margin-top:.2rem}
+  .comment-hidden{display:none}
+  .comment-hidden.show{display:flex}
+  .more-btn{margin-top:1rem;background:transparent;border:1px solid var(--brand);color:var(--brand);border-radius:999px;padding:.45em 1.2em;font-size:.85rem;cursor:pointer;transition:background .2s,color .2s}
+  .more-btn:hover{background:var(--brand);color:#fff}
+  .more-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  .faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;background:#fff}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;padding:.9rem 1rem;font-size:.94rem;font-weight:600;
+    color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s;
+  }
+  .faq-q:hover{background:var(--brand-light)}
+  .faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .faq-q .arrow{transition:transform .25s;color:var(--brand);flex-shrink:0}
+  .faq-item.open .faq-q{background:var(--brand-light)}
+  .faq-item.open .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.9rem;color:var(--ink-soft)}
+  .faq-a p{padding:0 1rem 1rem}
+
+  /* CTA 区块 */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-dark),#1f6f5c 62%,#2b8a72);
+    color:#eaf5f0;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+    box-shadow:var(--shadow);
+  }
+  .cta-band h2{font-size:clamp(1.3rem,3vw,2rem);margin-bottom:.7rem;color:#fff}
+  .cta-band p{max-width:38rem;margin:0 auto 1.5rem;font-size:.95rem;opacity:.92}
+  .cta-band .hero-cta{justify-content:center}
+
+  /* 页脚 */
+  .site-footer{background:#12352c;color:#c9ded7;padding:2.6rem 0 1.6rem;font-size:.9rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .footer-grid h3{font-size:.98rem;color:#fff;margin-bottom:.8rem;font-weight:700}
+  .footer-grid li{margin-bottom:.45rem}
+  .footer-grid a{color:#c9ded7;transition:color .2s}
+  .footer-grid a:hover,.footer-grid a:focus-visible{color:var(--accent);outline:none}
+  .footer-brand .logo{color:#fff;margin-bottom:.7rem}
+  .footer-brand p{font-size:.86rem;opacity:.85;max-width:19rem}
+  .copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;text-align:center;font-size:.8rem;opacity:.75}
+
+  /* 回到顶部 */
+  #toTop{
+    position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,background .2s;z-index:60;
+  }
+  #toTop.show{opacity:1;visibility:visible}
+  #toTop:hover{background:var(--brand-dark)}
+  #toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* Toast */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+    box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s;z-index:99;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .grid-cards{grid-template-columns:repeat(2,1fr)}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+    .hero-visual{max-width:36rem}
+    .float-card{left:auto;right:.8rem;bottom:-1rem}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;margin-left:auto}
+    .nav-actions{order:3}
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+      padding:.6rem 1rem 1rem;gap:.1rem;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.75em .8em;font-size:.95rem}
+    .search-mini input{width:7rem}
+    .nav-inner{position:relative;flex-wrap:wrap}
+    .about-grid,.two-col{grid-template-columns:1fr}
+    .grid-cards{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr}
+    .hero-cta{flex-direction:column;align-items:stretch}
+    .hero-cta .btn{text-align:center}
+  }
+  @media (max-width:420px){
+    .search-mini{display:none}
+    .float-card{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="磨菇tv传媒 首页"><span class="dot" aria-hidden="true"></span>磨菇tv传媒</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#matrix">内容矩阵</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#voices">观众之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作通道</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-mini">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品关键词" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">磨菇tv传媒·让<em>真实表达</em>被更多人看见</h1>
+        <p class="lead">磨菇tv传媒是一个以原创短视频与网络直播为核心的内容品牌。我们走进城市街巷、创作现场与普通人生活，用克制的镜头和扎实的叙事，记录值得被留存的瞬间。</p>
+        <div class="hero-tags">
+          <span class="tag">原创短视频</span>
+          <span class="tag">网络直播</span>
+          <span class="tag">城市文化纪录</span>
+          <span class="tag">创作者孵化</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#contact">洽谈内容合作</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="磨菇tv传媒创作团队在录音棚内进行节目录制" loading="eager" width="900" height="675">
+        <div class="float-card">
+          <span class="pulse" aria-hidden="true"></span>
+          <div><strong>本周直播 6 场</strong><span>城市纪实·创作对谈</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section class="stats" aria-label="磨菇tv传媒关键数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>1,800+</b><span>原创内容作品</span></div>
+      <div class="stat"><b>120+</b><span>签约与孵化创作者</span></div>
+      <div class="stat"><b>38 城</b><span>城市文化纪实足迹</span></div>
+      <div class="stat"><b>4.6 亿</b><span>全平台内容播放</span></div>
+    </div>
+  </section>
+
+  <!-- 内容矩阵 -->
+  <section id="matrix" aria-labelledby="matrixTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CONTENT MATRIX</span>
+        <h2 id="matrixTitle">磨菇tv传媒的四条内容主线</h2>
+        <p>我们围绕纪实、剧情、直播与文化四个方向构建内容矩阵，让不同类型的表达都能找到合适的呈现方式，也让品牌合作拥有更自然的内容落点。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒纪实短片拍摄现场记录城市街头日常" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>城市纪实短片</h3>
+            <p>以一座城、一条街、一个行业为切口，用 5 至 15 分钟讲述真实人物与生活切片，强调现场感与可验证细节。</p>
+            <div class="card-meta"><span>月度更新</span><button class="like-btn" type="button" data-likes="128" aria-pressed="false">♡ 128</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒自制剧片场摄像机与灯光设备布置" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>轻剧情自制剧</h3>
+            <p>每季 8 至 12 集的短剧集，围绕职场、家庭与成长题材展开，以生活化台词和细腻情绪获得观众共鸣。</p>
+            <div class="card-meta"><span>季播</span><button class="like-btn" type="button" data-likes="96" aria-pressed="false">♡ 96</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒直播间主播在灯光前与观众互动交流" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>互动直播栏目</h3>
+            <p>包括创作对谈、幕后探班与主题连麦，固定时段开播，观众可在直播间即时提问并参与内容选题。</p>
+            <div class="card-meta"><span>每周三·周六</span><button class="like-btn" type="button" data-likes="214" aria-pressed="false">♡ 214</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品精选 + 标签筛选 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SELECTED WORKS</span>
+        <h2 id="worksTitle">作品精选与标签筛选</h2>
+        <p>点击下方标签，按题材快速浏览磨菇tv传媒近期的代表作品。所有条目均可通过搜索框按标题关键词过滤。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="作品题材筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="纪实">城市纪实</button>
+        <button class="chip" type="button" data-filter="剧情">轻剧情</button>
+        <button class="chip" type="button" data-filter="直播">直播栏目</button>
+        <button class="chip" type="button" data-filter="人物">人物访谈</button>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite">当前显示 6 部作品</p>
+      <div class="grid-cards" id="workGrid">
+        <article class="card" data-cat="纪实" data-title="凌晨四点的早市">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒城市纪实作品凌晨四点的早市摊主忙碌场景" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>凌晨四点的早市</h3>
+            <p>跟随三位摊主度过一个清晨，记录城市苏醒之前最真实的劳动节奏与彼此照应的默契。</p>
+            <div class="card-meta"><span>城市纪实 · 12 分钟</span><button class="like-btn" type="button" data-likes="87" aria-pressed="false">♡ 87</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧情" data-title="第二杯半价">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒轻剧情作品第二杯半价咖啡馆里两位主角对话" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>第二杯半价</h3>
+            <p>一间小咖啡馆里，两个人用半年时间学会如何把告别说出口。轻剧情系列第三季首集。</p>
+            <div class="card-meta"><span>轻剧情 · 18 分钟</span><button class="like-btn" type="button" data-likes="152" aria-pressed="false">♡ 152</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="直播" data-title="镜头背后的十小时">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒直播栏目镜头背后的十小时幕后工作场景" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>镜头背后的十小时</h3>
+            <p>一场直播从选题会到收工的完整流程，编导、摄像与主播同屏复盘，回答观众关于制作的提问。</p>
+            <div class="card-meta"><span>直播栏目 · 90 分钟</span><button class="like-btn" type="button" data-likes="243" aria-pressed="false">♡ 243</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="人物" data-title="手艺人的第二次创业">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒人物访谈手艺人的第二次创业主人公在工作室" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>手艺人的第二次创业</h3>
+            <p>一位做了二十年木作的手艺人，在四十岁重新学习拍摄与讲述，把工坊搬进了短视频镜头。</p>
+            <div class="card-meta"><span>人物访谈 · 22 分钟</span><button class="like-btn" type="button" data-likes="118" aria-pressed="false">♡ 118</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪实" data-title="沿河而居的老街">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒城市纪实作品沿河而居的老街房屋与河道" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>沿河而居的老街</h3>
+            <p>记录一条老街改造前的最后一个夏天，居民、店铺与河水共同构成的城市记忆样本。</p>
+            <div class="card-meta"><span>城市纪实 · 15 分钟</span><button class="like-btn" type="button" data-likes="76" aria-pressed="false">♡ 76</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="直播" data-title="创作对谈夜">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=640&q=70" alt="磨菇tv传媒创作对谈夜直播现场主持人与嘉宾讨论" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <h3>创作对谈夜</h3>
+            <p>每期邀请一位磨菇tv传媒合作创作者，聊选题、聊失败、聊如何坚持，观众可在弹幕中提交问题。</p>
+            <div class="card-meta"><span>直播栏目 · 60 分钟</span><button class="like-btn" type="button" data-likes="189" aria-pressed="false">♡ 189</button></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换标签或搜索词。</div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="磨菇tv传媒团队在会议室讨论内容选题的场景" loading="lazy" width="800" height="640">
+        <div class="badge">成立于<br>2018 年</div>
+      </div>
+      <div class="about-txt">
+        <h2 id="aboutTitle">关于磨菇tv传媒</h2>
+        <p>磨菇tv传媒起步于一支五人小团队，最初只是想把身边普通人的故事拍下来。随着内容积累，我们逐步建立起选题、拍摄、后期与运营协同的工作方式，并形成纪实、剧情、直播、访谈并行的内容结构。</p>
+        <p>我们相信优质内容来自对细节的耐心。每一部作品在开拍前都会完成至少两轮走访与核实，确保镜头中的人物与场景经得起回看。对品牌客户，我们同样坚持先理解业务，再谈创意表达。</p>
+        <ul class="value-list">
+          <li>真实优先：不夸大、不摆拍，人物与故事经得起核对。</li>
+          <li>长期主义：与创作者签长期合约，给予稳定产出空间。</li>
+          <li>克制表达：少用煽情配乐，把注意力还给内容本身。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 发展历程 -->
+  <section id="journey" aria-labelledby="journeyTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">MILESTONES</span>
+        <h2 id="journeyTitle">磨菇tv传媒的发展历程</h2>
+        <p style="margin:0 auto">从街拍短片到多线内容矩阵，每一步都对应着一次对内容边界的尝试。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2018 · 起步</time>
+          <h3>五人小组与第一批街拍短片</h3>
+          <p>以城市街拍和市集短纪录起步，完成首批 30 部作品，确立纪实方向的基本影像语言。</p>
+        </div>
+        <div class="tl-item">
+          <time>2020 · 转型</time>
+          <h3>上线磨菇tv传媒直播栏目</h3>
+          <p>推出固定时段直播，围绕创作幕后与观众互动展开，逐步形成可参与、可讨论的内容场域。</p>
+        </div>
+        <div class="tl-item">
+          <time>2022 · 拓展</time>
+          <h3>自制轻剧情剧集首季上线</h3>
+          <p>完成从纪录到叙事的跨越，首季 8 集短剧获得平台专题推荐，也为品牌定制内容提供新样本。</p>
+        </div>
+        <div class="tl-item">
+          <time>2024 · 深耕</time>
+          <h3>创作者孵化计划启动</h3>
+          <p>面向新锐创作者开放拍摄与后期支持，累计签约与孵化 120 余位创作者，覆盖多个城市。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 · 现在</time>
+          <h3>城市文化纪实进入第三季</h3>
+          <p>纪实系列足迹覆盖 38 座城市，同步推进品牌内容合作与公益主题项目，坚持真实表达的创作立场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众之声 + FAQ -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap two-col">
+      <div class="panel">
+        <h2 id="voicesTitle">观众之声</h2>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div><strong>林间小语</strong><time>2026-11-28</time><p>看完《凌晨四点的早市》很有感触，磨菇tv传媒没有刻意煽情，镜头很稳，人物说话也很自然，这种克制很难得。</p></div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div><strong>陈一舟</strong><time>2026-11-22</time><p>直播对谈那期聊到了选题被否定的过程，听完反而更信任这个团队，愿意继续追磨菇tv传媒的更新。</p></div>
+        </div>
+        <div class="comment comment-hidden">
+          <div class="avatar" aria-hidden="true">吴</div>
+          <div><strong>吴向晚</strong><time>2026-11-15</time><p>轻剧情系列的台词写得很生活化，第二杯半价最后没有安排大团圆，反而让整个故事更成立。</p></div>
+        </div>
+        <div class="comment comment-hidden">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div><strong>周禾</strong><time>2026-11-06</time><p>作为同行，很欣赏磨菇tv传媒对画面的控制力，纪录作品里的环境音处理尤其舒服，不会抢人物说话。</p></div>
+        </div>
+        <button class="more-btn" type="button" id="moreComments" aria-expanded="false">展开更多评论</button>
+      </div>
+      <div class="panel" id="faq">
+        <h2>常见问题</h2>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">磨菇tv传媒的内容主要在哪里观看？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>磨菇tv传媒的原创作品会在品牌官网作品页首发，并同步更新至合作视频平台。直播栏目按固定时段在官方直播间开播，具体时间可查看页面顶部的导航与直播预告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">品牌可以与磨菇tv传媒合作定制内容吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。我们提供纪实短片、轻剧情植入与直播专场三类合作形式，先由内容团队了解业务目标，再给出选题与拍摄方案，通常需要提前三至四周沟通排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何加入创作者孵化计划？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通过页面底部的合作通道提交作品链接与个人简介即可。我们会在一到两周内完成初审，通过后会安排一次线上沟通，重点了解你的选题方向与更新节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品拍摄周期一般多长？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>单集纪实短片从走访到成片约两到三周，轻剧情因涉及剧本与演员排练，通常需要四到六周。直播栏目筹备期较短，但需要提前完成嘉宾沟通与流程彩排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contactTitle">与磨菇tv传媒一起做内容</h2>
+        <p>无论你是希望讲述品牌故事的团队，还是想认真做作品的创作者，都欢迎与我们聊聊。把你的想法发过来，剩下的我们一起拆解成可执行的拍摄计划。</p>
+        <div class="hero-cta">
+          <button class="btn btn-accent" type="button" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#works" style="color:#fff;border-color:rgba(255,255,255,.7)">先看看作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>磨菇tv传媒</div>
+        <p>磨菇tv传媒专注原创短视频、网络直播与城市文化纪实，以真实表达与品质创作为长期方向。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#matrix">内容矩阵</a></li>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#journey">发展历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#voices">观众之声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">内容合作</a></li>
+          <li><a href="#contact">创作者投稿</a></li>
+          <li><a href="#contact">媒体联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2018–2026 磨菇tv传媒 · 保留所有权利 · 本页内容用于品牌官方展示</p>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer;
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){el.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      if(liked){
+        btn.textContent='♥ '+(base+1);
+        btn.setAttribute('aria-pressed','true');
+        toast('已点赞，感谢支持');
+      }else{
+        btn.textContent='♡ '+base;
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消点赞');
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var filterResult=document.getElementById('filterResult');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+  var searchTerm='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=card.getAttribute('data-title')||'';
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okSearch=(searchTerm===''||title.indexOf(searchTerm)>-1);
+      var show=okCat&&okSearch;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    filterResult.textContent='当前显示 '+shown+' 部作品';
+    emptyTip.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function runSearch(){
+    searchTerm=(searchInput.value||'').trim();
+    if(searchTerm){
+      applyFilter();
+      document.getElementById('works').scrollIntoView({behavior:'smooth',block:'start'});
+      toast('已按“'+searchTerm+'”筛选作品');
+    }else{
+      applyFilter();
+      toast('请输入搜索关键词');
+    }
+  }
+  searchBtn.addEventListener('click',runSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();runSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''&&searchTerm!==''){
+      searchTerm='';
+      applyFilter();
+    }
+  });
+
+  /* 评论展开 */
+  var moreComments=document.getElementById('moreComments');
+  moreComments.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.comment-hidden');
+    var isExpanded=moreComments.getAttribute('aria-expanded')==='true';
+    hidden.forEach(function(c){c.classList.toggle('show',!isExpanded);});
+    moreComments.setAttribute('aria-expanded',isExpanded?'false':'true');
+    moreComments.textContent=isExpanded?'展开更多评论':'收起评论';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){toast('链接已复制，欢迎分享给需要的人');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');done();}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
